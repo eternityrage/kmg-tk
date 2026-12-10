@@ -5838,5 +5838,21 @@
             },
             "recycled": true
         }
+    },
+    {
+        "video_name": "grok-video-5b332cc0-659d-44aa-ab2c-1f367b37cd54 (1)_subtitled.mp4",
+        "metadata": {
+            "title": "2 Girls, 1 Coffee, and 10/10 Savage Roasts (My Favorite KaffeMate Moment)",
+            "description": "I swear every time I step into KaffeMate Bugs, these two girls serve the funniest, most real conversations over coffee\u2014like I\u2019m just eavesdropping on my own bestie group chat. This round is all roasting boyfriends (and anyone who thinks they can get away with \u201cnothing happened\u201d)\u2014sip by sip, roast by roast. Like if this is how you and your bestie talk! Comment funniest friend moment! Follow KaffeMate Bugs! for more laughs, sassy coffee energy, and unforgettable girl-coded chaos.",
+            "success_flags": {
+                "instagram_reel": false,
+                "instagram_story": false,
+                "facebook_reel": false,
+                "facebook_story": false,
+                "threads": false,
+                "youtube": false
+            },
+            "recycled": true
+        }
     }
 ]
